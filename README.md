@@ -37,22 +37,22 @@ Total: **194,971** lines of code across **647** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 409 · **Forks**: 26 · **Open issues**: 6 · **Contributors**: 4
+- **Stars**: 420 · **Forks**: 27 · **Open issues**: 7 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 19 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 1 · **Commits**: 1258
+- **Releases**: 25 · **Merged PRs**: 19 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 2 · **Commits**: 1258
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 0 | 0 | 1 | 0 | 173 |
-| last60d | 2026-09-30 | 15 | 1 | 0 | 3 | 1 | 397 |
-| 90d | 2026-08-31 | 20 | 16 | 0 | 4 | 1 | 694 |
-| last180d | 2026-06-02 | 25 | 19 | 0 | 5 | 1 | 1065 |
-| 360d | 2025-12-04 | 25 | 19 | 0 | 5 | 1 | 1236 |
-| last720d | 2024-12-09 | 25 | 19 | 0 | 5 | 1 | 1258 |
+| 30d | 2026-10-31 | 7 | 0 | 0 | 1 | 1 | 173 |
+| last60d | 2026-10-01 | 15 | 1 | 0 | 3 | 2 | 397 |
+| 90d | 2026-09-01 | 20 | 16 | 0 | 4 | 2 | 694 |
+| last180d | 2026-06-03 | 25 | 19 | 0 | 5 | 2 | 1065 |
+| 360d | 2025-12-05 | 25 | 19 | 0 | 5 | 2 | 1236 |
+| last720d | 2024-12-10 | 25 | 19 | 0 | 5 | 2 | 1258 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sdrtop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:53:15Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:33:19Z._
