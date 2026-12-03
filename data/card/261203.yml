@@ -1,0 +1,161 @@
+about:
+  description: "Terminal monitor for SDR hardware - written in Rust. Early development."
+  license: GPL-3.0
+  homepage: 
+  head: 9340cb4
+  archived: false
+  latestVersion: "v0.8.2"
+  latestRelease: "v0.8.2"
+  latestPrerelease: ""
+  collectedAt: 2026-12-03T00:34:00Z
+timeline:
+  created: 2026-05-27
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-28
+  lastRelease: 2026-11-28
+  lastPrerelease: 
+popularity:
+  star: 426
+  watcher: 2
+  fork: 27
+  release: 25
+  contributor: 4
+  pullRequest: 21
+  issue: 7
+language:
+  Rust: 9766347
+  HTML: 202342
+  Python: 96243
+  JavaScript: 92714
+  Shell: 67309
+  C: 33187
+  Dockerfile: 3182
+totalBytes: 10261324
+recent:
+  last30d:
+    since: 2026-11-03
+    release: 6
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 1
+    openIssue: 1
+    commit: 218
+  last60d:
+    since: 2026-10-04
+    release: 14
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 3
+    openIssue: 2
+    commit: 442
+  last90d:
+    since: 2026-09-04
+    release: 19
+    mergedPR: 16
+    openPR: 0
+    closedIssue: 3
+    openIssue: 2
+    commit: 739
+  last180d:
+    since: 2026-06-06
+    release: 25
+    mergedPR: 17
+    openPR: 0
+    closedIssue: 5
+    openIssue: 2
+    commit: 1110
+  last360d:
+    since: 2025-12-08
+    release: 25
+    mergedPR: 19
+    openPR: 0
+    closedIssue: 5
+    openIssue: 2
+    commit: 1281
+  last720d:
+    since: 2024-12-13
+    release: 25
+    mergedPR: 19
+    openPR: 0
+    closedIssue: 5
+    openIssue: 2
+    commit: 1303
+total:
+  release: 25
+  mergedPR: 19
+  openPR: 0
+  closedIssue: 5
+  openIssue: 2
+  commit: 1303
+---
+path: /home/runner/.x-repo/github.com/musithang/sdrtop
+collectedAt: 2026-12-03T00:34:08Z
+loc:
+  Rust:
+    code: 193879
+    comments: 8548
+    blanks: 16253
+    files: 597
+  Json:
+    code: 6881
+    comments: 0
+    blanks: 0
+    files: 4
+  Python:
+    code: 1800
+    comments: 173
+    blanks: 307
+    files: 14
+  Toml:
+    code: 1400
+    comments: 345
+    blanks: 224
+    files: 66
+  JavaScript:
+    code: 1196
+    comments: 244
+    blanks: 89
+    files: 10
+  Html:
+    code: 1027
+    comments: 9
+    blanks: 31
+    files: 3
+  Sh:
+    code: 981
+    comments: 432
+    blanks: 115
+    files: 9
+  C:
+    code: 570
+    comments: 76
+    blanks: 14
+    files: 1
+  CHeader:
+    code: 103
+    comments: 5
+    blanks: 7
+    files: 1
+  Svg:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 6
+  Xml:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 12016
+    blanks: 3270
+    files: 74
+total:
+  code: 209950
+  comments: 56467
+  blanks: 22867
+  files: 786
+---
+
+---
