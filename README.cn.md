@@ -14,14 +14,14 @@ x install sdrtop
 
 ## 代码洞察
 
-合计: **213,627** 行代码（覆盖前 5 种语言、共 **705** 个文件）。
+合计: **219,369** 行代码（覆盖前 5 种语言、共 **718** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 199,663 | 8,680 | 16,658 | 611 |
+| Rust | 205,347 | 8,768 | 17,080 | 623 |
 | Json | 6,881 | 0 | 0 | 4 |
 | Python | 1,800 | 173 | 307 | 14 |
-| Toml | 1,399 | 345 | 224 | 66 |
+| Toml | 1,419 | 347 | 228 | 67 |
 | JavaScript | 1,196 | 244 | 89 | 10 |
 
 ## 源代码
@@ -31,38 +31,38 @@ x install sdrtop
 
 ## 发布
 
-- **最新版本**: `v0.8.2` (2026-11-28)
+- **最新版本**: `v0.8.3` (2026-12-05)
 - **最近提交**: 2026-12-05
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 428 · **Fork**: 27 · **开放 issue**: 7 · **贡献者**: 4
+- **Star**: 441 · **Fork**: 27 · **开放 issue**: 7 · **贡献者**: 4
 
 ## 累计统计
 
-- **发布数**: 25 · **已合并 PR**: 19 · **开放 PR**: 0 · **已关闭 issue**: 5 · **开放 issue**: 2 · **提交数**: 1313
+- **发布数**: 26 · **已合并 PR**: 19 · **开放 PR**: 0 · **已关闭 issue**: 5 · **开放 issue**: 2 · **提交数**: 1327
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 5 | 0 | 0 | 1 | 1 | 228 |
-| last60d | 2026-10-06 | 13 | 0 | 0 | 3 | 2 | 452 |
-| 90d | 2026-09-06 | 18 | 16 | 0 | 3 | 2 | 749 |
-| last180d | 2026-06-08 | 25 | 17 | 0 | 5 | 2 | 1120 |
-| 360d | 2025-12-10 | 25 | 19 | 0 | 5 | 2 | 1291 |
-| last720d | 2024-12-15 | 25 | 19 | 0 | 5 | 2 | 1313 |
+| 30d | 2026-11-06 | 6 | 0 | 0 | 1 | 1 | 0 |
+| last60d | 2026-10-07 | 14 | 0 | 0 | 3 | 2 | 0 |
+| 90d | 2026-09-07 | 19 | 11 | 0 | 3 | 2 | 0 |
+| last180d | 2026-06-09 | 26 | 17 | 0 | 5 | 2 | 0 |
+| 360d | 2025-12-11 | 26 | 19 | 0 | 5 | 2 | 0 |
+| last720d | 2024-12-16 | 26 | 19 | 0 | 5 | 2 | 1327 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [install.sh](https://github.com/musithang/sdrtop/releases/download/v0.8.2/install.sh) | 40.0 KiB | `other` |
-| [sdrtop-0.8.2-aarch64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.2/sdrtop-0.8.2-aarch64-apple-darwin.tar.gz) | 11.7 MiB | `native/darwin/arm64` |
-| [sdrtop-0.8.2-x86_64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.2/sdrtop-0.8.2-x86_64-apple-darwin.tar.gz) | 12.9 MiB | `native/darwin/x64` |
-| [sdrtop-0.8.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.2/sdrtop-0.8.2-x86_64-unknown-linux-gnu.tar.gz) | 13.0 MiB | `native/linux/x64/glibc` |
-| [SHA256SUMS](https://github.com/musithang/sdrtop/releases/download/v0.8.2/SHA256SUMS) | 401 B | `other` |
+| [install.sh](https://github.com/musithang/sdrtop/releases/download/v0.8.3/install.sh) | 40.6 KiB | `other` |
+| [sdrtop-0.8.3-aarch64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.3/sdrtop-0.8.3-aarch64-apple-darwin.tar.gz) | 12.5 MiB | `native/darwin/arm64` |
+| [sdrtop-0.8.3-x86_64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.3/sdrtop-0.8.3-x86_64-apple-darwin.tar.gz) | 13.9 MiB | `native/darwin/x64` |
+| [sdrtop-0.8.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.3/sdrtop-0.8.3-x86_64-unknown-linux-gnu.tar.gz) | 14.0 MiB | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/musithang/sdrtop/releases/download/v0.8.3/SHA256SUMS) | 401 B | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ sdrtop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:32:32Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:52:23Z._
