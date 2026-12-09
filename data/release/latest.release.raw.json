@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 14642234,
       "digest": "sha256:5e2b1368bd94ee273a1530c464ef0f7161ed2af8e8d9dd7e1d1d740b60396cf8",
-      "download_count": 34,
+      "download_count": 38,
       "created_at": "2026-12-05T14:55:36Z",
       "updated_at": "2026-12-05T14:55:36Z",
       "browser_download_url": "https://github.com/musithang/sdrtop/releases/download/v0.8.3/sdrtop-0.8.3-x86_64-unknown-linux-gnu.tar.gz"
