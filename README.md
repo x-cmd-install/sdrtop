@@ -14,14 +14,14 @@ x install sdrtop
 
 ## Code insight
 
-Total: **226,041** lines of code across **733** files in the top 5 languages.
+Total: **232,444** lines of code across **742** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 211,978 | 8,874 | 17,583 | 638 |
+| Rust | 218,385 | 8,982 | 18,020 | 648 |
 | Json | 6,881 | 0 | 0 | 4 |
 | Python | 1,800 | 173 | 307 | 14 |
-| Toml | 1,423 | 348 | 230 | 67 |
+| Toml | 1,419 | 349 | 232 | 66 |
 | JavaScript | 1,196 | 244 | 89 | 10 |
 
 ## Source
@@ -32,7 +32,7 @@ Total: **226,041** lines of code across **733** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.3` (2026-12-05)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-12
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **226,041** lines of code across **733** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 19 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 3 · **Commits**: 1342
+- **Releases**: 26 · **Merged PRs**: 19 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 3 · **Commits**: 1351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 0 | 0 | 1 | 2 | 218 |
-| last60d | 2026-10-12 | 12 | 0 | 0 | 3 | 3 | 425 |
-| 90d | 2026-09-12 | 19 | 5 | 0 | 3 | 3 | 708 |
-| last180d | 2026-06-14 | 26 | 16 | 0 | 4 | 3 | 1148 |
-| 360d | 2025-12-16 | 26 | 19 | 0 | 5 | 3 | 1320 |
-| last720d | 2024-12-21 | 26 | 19 | 0 | 5 | 3 | 1342 |
+| 30d | 2026-11-12 | 5 | 0 | 0 | 1 | 2 | 227 |
+| last60d | 2026-10-13 | 12 | 0 | 0 | 2 | 3 | 434 |
+| 90d | 2026-09-13 | 19 | 5 | 0 | 3 | 3 | 717 |
+| last180d | 2026-06-15 | 26 | 16 | 0 | 4 | 3 | 1157 |
+| 360d | 2025-12-17 | 26 | 19 | 0 | 5 | 3 | 1329 |
+| last720d | 2024-12-22 | 26 | 19 | 0 | 5 | 3 | 1351 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sdrtop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:54:47Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:04:06Z._
