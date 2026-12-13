@@ -14,11 +14,11 @@ x install sdrtop
 
 ## Code insight
 
-Total: **232,444** lines of code across **742** files in the top 5 languages.
+Total: **234,391** lines of code across **746** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 218,385 | 8,982 | 18,020 | 648 |
+| Rust | 220,332 | 9,053 | 18,144 | 652 |
 | Json | 6,881 | 0 | 0 | 4 |
 | Python | 1,800 | 173 | 307 | 14 |
 | Toml | 1,419 | 349 | 232 | 66 |
@@ -32,7 +32,7 @@ Total: **232,444** lines of code across **742** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.3` (2026-12-05)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **232,444** lines of code across **742** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 19 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 3 · **Commits**: 1351
+- **Releases**: 26 · **Merged PRs**: 19 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 2 · **Commits**: 1360
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 5 | 0 | 0 | 1 | 2 | 227 |
-| last60d | 2026-10-13 | 12 | 0 | 0 | 2 | 3 | 434 |
-| 90d | 2026-09-13 | 19 | 5 | 0 | 3 | 3 | 717 |
-| last180d | 2026-06-15 | 26 | 16 | 0 | 4 | 3 | 1157 |
-| 360d | 2025-12-17 | 26 | 19 | 0 | 5 | 3 | 1329 |
-| last720d | 2024-12-22 | 26 | 19 | 0 | 5 | 3 | 1351 |
+| 30d | 2026-11-13 | 5 | 0 | 0 | 2 | 1 | 181 |
+| last60d | 2026-10-14 | 12 | 0 | 0 | 3 | 2 | 393 |
+| 90d | 2026-09-14 | 19 | 5 | 0 | 4 | 2 | 680 |
+| last180d | 2026-06-16 | 26 | 16 | 0 | 5 | 2 | 1118 |
+| 360d | 2025-12-18 | 26 | 19 | 0 | 6 | 2 | 1338 |
+| last720d | 2024-12-23 | 26 | 19 | 0 | 6 | 2 | 1360 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sdrtop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:04:06Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:52:45Z._
