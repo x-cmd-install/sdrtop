@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 15721254,
       "digest": "sha256:bd021baaf37f18636e541956ca30a72d2d87468566a30923f18e5a42bb7b57fd",
-      "download_count": 29,
+      "download_count": 38,
       "created_at": "2026-12-15T23:30:55Z",
       "updated_at": "2026-12-15T23:30:56Z",
       "browser_download_url": "https://github.com/musithang/sdrtop/releases/download/v0.8.4/sdrtop-0.8.4-x86_64-unknown-linux-gnu.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 401,
       "digest": "sha256:f1ad7e3481d64998e554df9ea3ea55a6f9f74892d92ebf72c9b936b465f2c755",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-15T23:30:55Z",
       "updated_at": "2026-12-15T23:30:55Z",
       "browser_download_url": "https://github.com/musithang/sdrtop/releases/download/v0.8.4/SHA256SUMS"
