@@ -14,14 +14,14 @@ x install sdrtop
 
 ## Code insight
 
-Total: **243,700** lines of code across **770** files in the top 5 languages.
+Total: **243,729** lines of code across **770** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 229,605 | 9,249 | 18,896 | 674 |
+| Rust | 229,634 | 9,249 | 18,900 | 674 |
 | Json | 6,881 | 0 | 0 | 4 |
 | Python | 1,800 | 173 | 307 | 14 |
-| Toml | 1,455 | 357 | 238 | 68 |
+| Toml | 1,455 | 359 | 238 | 68 |
 | JavaScript | 1,196 | 244 | 89 | 10 |
 
 ## Source
@@ -31,38 +31,38 @@ Total: **243,700** lines of code across **770** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.8.4` (2026-12-15)
-- **Last commit**: 2026-12-21
+- **Latest**: `v0.8.5` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 447 · **Forks**: 28 · **Open issues**: 10 · **Contributors**: 4
+- **Stars**: 448 · **Forks**: 28 · **Open issues**: 12 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 20 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 5 · **Commits**: 1409
+- **Releases**: 28 · **Merged PRs**: 20 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 7 · **Commits**: 1411
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 1 | 0 | 1 | 4 | 178 |
-| last60d | 2026-10-23 | 11 | 1 | 0 | 1 | 5 | 388 |
-| 90d | 2026-09-23 | 20 | 3 | 0 | 3 | 5 | 628 |
-| last180d | 2026-06-25 | 26 | 17 | 0 | 4 | 5 | 1096 |
-| 360d | 2025-12-27 | 27 | 20 | 0 | 5 | 5 | 1385 |
-| last720d | 2025-01-01 | 27 | 20 | 0 | 5 | 5 | 1409 |
+| 30d | 2026-11-23 | 5 | 1 | 0 | 0 | 6 | 180 |
+| last60d | 2026-10-24 | 11 | 1 | 0 | 1 | 7 | 390 |
+| 90d | 2026-09-24 | 20 | 3 | 0 | 3 | 7 | 630 |
+| last180d | 2026-06-26 | 27 | 17 | 0 | 4 | 7 | 1098 |
+| 360d | 2025-12-28 | 28 | 20 | 0 | 5 | 7 | 1387 |
+| last720d | 2025-01-02 | 28 | 20 | 0 | 5 | 7 | 1411 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [install.sh](https://github.com/musithang/sdrtop/releases/download/v0.8.4/install.sh) | 40.6 KiB | `other` |
-| [sdrtop-0.8.4-aarch64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.4/sdrtop-0.8.4-aarch64-apple-darwin.tar.gz) | 13.5 MiB | `native/darwin/arm64` |
-| [sdrtop-0.8.4-x86_64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.4/sdrtop-0.8.4-x86_64-apple-darwin.tar.gz) | 14.9 MiB | `native/darwin/x64` |
-| [sdrtop-0.8.4-x86_64-unknown-linux-gnu.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.4/sdrtop-0.8.4-x86_64-unknown-linux-gnu.tar.gz) | 15.0 MiB | `native/linux/x64/glibc` |
-| [SHA256SUMS](https://github.com/musithang/sdrtop/releases/download/v0.8.4/SHA256SUMS) | 401 B | `other` |
+| [install.sh](https://github.com/musithang/sdrtop/releases/download/v0.8.5/install.sh) | 40.6 KiB | `other` |
+| [sdrtop-0.8.5-aarch64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-aarch64-apple-darwin.tar.gz) | 13.9 MiB | `native/darwin/arm64` |
+| [sdrtop-0.8.5-x86_64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-x86_64-apple-darwin.tar.gz) | 15.4 MiB | `native/darwin/x64` |
+| [sdrtop-0.8.5-x86_64-unknown-linux-gnu.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-x86_64-unknown-linux-gnu.tar.gz) | 15.4 MiB | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/musithang/sdrtop/releases/download/v0.8.5/SHA256SUMS) | 401 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sdrtop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:12:22Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:40:20Z._
