@@ -47,12 +47,12 @@ Total: **259,132** lines of code across **813** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 1 | 0 | 0 | 7 | 131 |
-| last60d | 2026-10-28 | 10 | 1 | 0 | 1 | 7 | 378 |
-| 90d | 2026-09-28 | 18 | 3 | 0 | 3 | 8 | 594 |
-| last180d | 2026-06-30 | 25 | 17 | 0 | 4 | 8 | 1122 |
-| 360d | 2026-01-01 | 28 | 20 | 0 | 5 | 8 | 1426 |
-| last720d | 2025-01-06 | 28 | 20 | 0 | 5 | 8 | 1450 |
+| 30d | 2026-11-28 | 4 | 1 | 0 | 0 | 7 | 131 |
+| last60d | 2026-10-29 | 10 | 1 | 0 | 1 | 7 | 378 |
+| 90d | 2026-09-29 | 18 | 3 | 0 | 3 | 8 | 594 |
+| last180d | 2026-07-01 | 25 | 17 | 0 | 4 | 8 | 1122 |
+| 360d | 2026-01-02 | 28 | 20 | 0 | 5 | 8 | 1426 |
+| last720d | 2025-01-07 | 28 | 20 | 0 | 5 | 8 | 1450 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sdrtop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:38:27Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:54:42Z._
