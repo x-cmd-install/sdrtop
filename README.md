@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Terminal monitor for SDR hardware - written in Rust. Early development.
+A bench instrument for software defined radios, living in your terminal. And Monas, the measuring engine under it, with an HTTP API. HackRF, RTL-SDR, Airspy, SDRplay and more, in Rust.
 
 [![x-cmd/install — sdrtop Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/sdrtop.svg)](https://x-cmd.com/install/sdrtop)
 
@@ -14,14 +14,14 @@ x install sdrtop
 
 ## Code insight
 
-Total: **259,132** lines of code across **813** files in the top 5 languages.
+Total: **260,164** lines of code across **815** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 244,916 | 9,616 | 20,130 | 712 |
+| Rust | 245,920 | 9,636 | 20,198 | 714 |
 | Json | 6,881 | 0 | 0 | 4 |
 | Python | 1,800 | 173 | 307 | 14 |
-| Toml | 1,555 | 377 | 250 | 73 |
+| Toml | 1,555 | 379 | 250 | 73 |
 | JavaScript | 1,196 | 244 | 89 | 10 |
 
 ## Source
@@ -31,8 +31,8 @@ Total: **259,132** lines of code across **813** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.8.5` (2026-12-22)
-- **Last commit**: 2026-12-26
+- **Latest**: `v0.8.6` (2026-12-28)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,28 +41,28 @@ Total: **259,132** lines of code across **813** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 20 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 8 · **Commits**: 1450
+- **Releases**: 29 · **Merged PRs**: 20 · **Open PRs**: 0 · **Closed issues**: 9 · **Open issues**: 4 · **Commits**: 1469
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 1 | 0 | 0 | 7 | 131 |
-| last60d | 2026-10-29 | 10 | 1 | 0 | 1 | 7 | 378 |
-| 90d | 2026-09-29 | 18 | 3 | 0 | 3 | 8 | 594 |
-| last180d | 2026-07-01 | 25 | 17 | 0 | 4 | 8 | 1122 |
-| 360d | 2026-01-02 | 28 | 20 | 0 | 5 | 8 | 1426 |
-| last720d | 2025-01-07 | 28 | 20 | 0 | 5 | 8 | 1450 |
+| 30d | 2026-11-29 | 4 | 1 | 0 | 4 | 2 | 150 |
+| last60d | 2026-10-30 | 11 | 1 | 0 | 5 | 3 | 397 |
+| 90d | 2026-09-30 | 19 | 2 | 0 | 7 | 4 | 613 |
+| last180d | 2026-07-02 | 26 | 17 | 0 | 8 | 4 | 1141 |
+| 360d | 2026-01-03 | 29 | 20 | 0 | 9 | 4 | 1445 |
+| last720d | 2025-01-08 | 29 | 20 | 0 | 9 | 4 | 1469 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [install.sh](https://github.com/musithang/sdrtop/releases/download/v0.8.5/install.sh) | 40.6 KiB | `other` |
-| [sdrtop-0.8.5-aarch64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-aarch64-apple-darwin.tar.gz) | 13.9 MiB | `native/darwin/arm64` |
-| [sdrtop-0.8.5-x86_64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-x86_64-apple-darwin.tar.gz) | 15.4 MiB | `native/darwin/x64` |
-| [sdrtop-0.8.5-x86_64-unknown-linux-gnu.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-x86_64-unknown-linux-gnu.tar.gz) | 15.4 MiB | `native/linux/x64/glibc` |
-| [SHA256SUMS](https://github.com/musithang/sdrtop/releases/download/v0.8.5/SHA256SUMS) | 401 B | `other` |
+| [install.sh](https://github.com/musithang/sdrtop/releases/download/v0.8.6/install.sh) | 40.6 KiB | `other` |
+| [sdrtop-0.8.6-aarch64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.6/sdrtop-0.8.6-aarch64-apple-darwin.tar.gz) | 14.4 MiB | `native/darwin/arm64` |
+| [sdrtop-0.8.6-x86_64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.6/sdrtop-0.8.6-x86_64-apple-darwin.tar.gz) | 15.9 MiB | `native/darwin/x64` |
+| [sdrtop-0.8.6-x86_64-unknown-linux-gnu.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.6/sdrtop-0.8.6-x86_64-unknown-linux-gnu.tar.gz) | 16.0 MiB | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/musithang/sdrtop/releases/download/v0.8.6/SHA256SUMS) | 401 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sdrtop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:54:42Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:58:48Z._

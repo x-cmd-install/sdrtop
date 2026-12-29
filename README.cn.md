@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Terminal monitor for SDR hardware - written in Rust. Early development.
+A bench instrument for software defined radios, living in your terminal. And Monas, the measuring engine under it, with an HTTP API. HackRF, RTL-SDR, Airspy, SDRplay and more, in Rust.
 
 [![x-cmd/install — sdrtop Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/sdrtop.svg?lang=zh)](https://x-cmd.com/install/sdrtop)
 
@@ -14,14 +14,14 @@ x install sdrtop
 
 ## 代码洞察
 
-合计: **259,132** 行代码（覆盖前 5 种语言、共 **813** 个文件）。
+合计: **260,164** 行代码（覆盖前 5 种语言、共 **815** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 244,916 | 9,616 | 20,130 | 712 |
+| Rust | 245,920 | 9,636 | 20,198 | 714 |
 | Json | 6,881 | 0 | 0 | 4 |
 | Python | 1,800 | 173 | 307 | 14 |
-| Toml | 1,555 | 377 | 250 | 73 |
+| Toml | 1,555 | 379 | 250 | 73 |
 | JavaScript | 1,196 | 244 | 89 | 10 |
 
 ## 源代码
@@ -31,8 +31,8 @@ x install sdrtop
 
 ## 发布
 
-- **最新版本**: `v0.8.5` (2026-12-22)
-- **最近提交**: 2026-12-26
+- **最新版本**: `v0.8.6` (2026-12-28)
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 5 个
 
 ## 流行度
@@ -41,28 +41,28 @@ x install sdrtop
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 20 · **开放 PR**: 0 · **已关闭 issue**: 5 · **开放 issue**: 8 · **提交数**: 1450
+- **发布数**: 29 · **已合并 PR**: 20 · **开放 PR**: 0 · **已关闭 issue**: 9 · **开放 issue**: 4 · **提交数**: 1469
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 1 | 0 | 0 | 7 | 131 |
-| last60d | 2026-10-29 | 10 | 1 | 0 | 1 | 7 | 378 |
-| 90d | 2026-09-29 | 18 | 3 | 0 | 3 | 8 | 594 |
-| last180d | 2026-07-01 | 25 | 17 | 0 | 4 | 8 | 1122 |
-| 360d | 2026-01-02 | 28 | 20 | 0 | 5 | 8 | 1426 |
-| last720d | 2025-01-07 | 28 | 20 | 0 | 5 | 8 | 1450 |
+| 30d | 2026-11-29 | 4 | 1 | 0 | 4 | 2 | 150 |
+| last60d | 2026-10-30 | 11 | 1 | 0 | 5 | 3 | 397 |
+| 90d | 2026-09-30 | 19 | 2 | 0 | 7 | 4 | 613 |
+| last180d | 2026-07-02 | 26 | 17 | 0 | 8 | 4 | 1141 |
+| 360d | 2026-01-03 | 29 | 20 | 0 | 9 | 4 | 1445 |
+| last720d | 2025-01-08 | 29 | 20 | 0 | 9 | 4 | 1469 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [install.sh](https://github.com/musithang/sdrtop/releases/download/v0.8.5/install.sh) | 40.6 KiB | `other` |
-| [sdrtop-0.8.5-aarch64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-aarch64-apple-darwin.tar.gz) | 13.9 MiB | `native/darwin/arm64` |
-| [sdrtop-0.8.5-x86_64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-x86_64-apple-darwin.tar.gz) | 15.4 MiB | `native/darwin/x64` |
-| [sdrtop-0.8.5-x86_64-unknown-linux-gnu.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.5/sdrtop-0.8.5-x86_64-unknown-linux-gnu.tar.gz) | 15.4 MiB | `native/linux/x64/glibc` |
-| [SHA256SUMS](https://github.com/musithang/sdrtop/releases/download/v0.8.5/SHA256SUMS) | 401 B | `other` |
+| [install.sh](https://github.com/musithang/sdrtop/releases/download/v0.8.6/install.sh) | 40.6 KiB | `other` |
+| [sdrtop-0.8.6-aarch64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.6/sdrtop-0.8.6-aarch64-apple-darwin.tar.gz) | 14.4 MiB | `native/darwin/arm64` |
+| [sdrtop-0.8.6-x86_64-apple-darwin.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.6/sdrtop-0.8.6-x86_64-apple-darwin.tar.gz) | 15.9 MiB | `native/darwin/x64` |
+| [sdrtop-0.8.6-x86_64-unknown-linux-gnu.tar.gz](https://github.com/musithang/sdrtop/releases/download/v0.8.6/sdrtop-0.8.6-x86_64-unknown-linux-gnu.tar.gz) | 16.0 MiB | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/musithang/sdrtop/releases/download/v0.8.6/SHA256SUMS) | 401 B | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ sdrtop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:54:43Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:58:48Z._
