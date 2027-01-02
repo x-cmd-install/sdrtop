@@ -1,0 +1,166 @@
+about:
+  description: "A bench instrument for software defined radios, living in your terminal. And Monas, the measuring engine under it, with an HTTP API. HackRF, RTL-SDR, Airspy, SDRplay and more, in Rust."
+  license: GPL-3.0
+  homepage: 
+  head: c95fe87
+  archived: false
+  latestVersion: "v0.8.6"
+  latestRelease: "v0.8.6"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:24:30Z
+timeline:
+  created: 2026-05-27
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-28
+  lastRelease: 2026-12-28
+  lastPrerelease: 
+popularity:
+  star: 452
+  watcher: 3
+  fork: 29
+  release: 29
+  contributor: 4
+  pullRequest: 22
+  issue: 15
+language:
+  Rust: 12603810
+  HTML: 255463
+  Python: 96243
+  JavaScript: 92714
+  Shell: 76967
+  C: 33187
+  Dockerfile: 3182
+totalBytes: 13161566
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 4
+    openIssue: 4
+    commit: 162
+  last60d:
+    since: 2026-11-03
+    release: 10
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 5
+    openIssue: 5
+    commit: 409
+  last90d:
+    since: 2026-10-04
+    release: 18
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 7
+    openIssue: 6
+    commit: 625
+  last180d:
+    since: 2026-07-06
+    release: 26
+    mergedPR: 17
+    openPR: 0
+    closedIssue: 8
+    openIssue: 6
+    commit: 1153
+  last360d:
+    since: 2026-01-07
+    release: 29
+    mergedPR: 20
+    openPR: 0
+    closedIssue: 9
+    openIssue: 6
+    commit: 1457
+  last720d:
+    since: 2025-01-12
+    release: 29
+    mergedPR: 20
+    openPR: 0
+    closedIssue: 9
+    openIssue: 6
+    commit: 1481
+total:
+  release: 29
+  mergedPR: 20
+  openPR: 0
+  closedIssue: 9
+  openIssue: 6
+  commit: 1481
+---
+path: /home/runner/.x-repo/github.com/musithang/sdrtop
+collectedAt: 2027-01-02T07:24:42Z
+loc:
+  Rust:
+    code: 258251
+    comments: 9898
+    blanks: 21205
+    files: 760
+  Json:
+    code: 6881
+    comments: 0
+    blanks: 0
+    files: 4
+  Python:
+    code: 1800
+    comments: 173
+    blanks: 307
+    files: 14
+  Toml:
+    code: 1629
+    comments: 395
+    blanks: 259
+    files: 77
+  JavaScript:
+    code: 1196
+    comments: 244
+    blanks: 89
+    files: 10
+  Sh:
+    code: 1097
+    comments: 520
+    blanks: 146
+    files: 13
+  Html:
+    code: 1035
+    comments: 9
+    blanks: 31
+    files: 3
+  C:
+    code: 570
+    comments: 76
+    blanks: 14
+    files: 1
+  CHeader:
+    code: 103
+    comments: 5
+    blanks: 7
+    files: 1
+  Svg:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 6
+  Xml:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 14586
+    blanks: 4025
+    files: 116
+  Text:
+    code: 0
+    comments: 1799
+    blanks: 0
+    files: 1
+total:
+  code: 275493
+  comments: 69640
+  blanks: 28920
+  files: 1007
+---
+
+---
